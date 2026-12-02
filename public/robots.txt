@@ -3,4 +3,4 @@ Allow: /
 Disallow: /w/
 Disallow: /api/
 
-Sitemap: https://wish-craft-psi.vercel.app/sitemap.xml
+Sitemap: https://wish-craft-8wcu.vercel.app/sitemap.xml
