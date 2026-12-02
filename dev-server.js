@@ -56,7 +56,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, () => {
   const testPay = !process.env.RAZORPAY_KEY_ID, local = !process.env.SUPABASE_URL;
-  console.log(`\n  WishCraft running → http://localhost:${PORT}\n`);
+  console.log(`\n  Bearwish running → http://localhost:${PORT}\n`);
   console.log(`  Storage : ${local ? 'LOCAL test files in .data/' : 'Supabase'}`);
   console.log(`  Payments: ${testPay ? 'TEST MODE (no real money; add Razorpay keys to .env)' : process.env.RAZORPAY_KEY_ID.startsWith('rzp_test_') ? 'Razorpay TEST keys' : 'Razorpay LIVE keys'}\n`);
 });

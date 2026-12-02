@@ -1,4 +1,4 @@
-# WishCraft ✨: paid animated cards (₹30, a ₹5 discount on ₹35)
+# Bearwish ✨: paid animated cards (₹30, a ₹5 discount on ₹35)
 
 People make an animated wish, proposal or apology card with photos and music, preview it for free,
 pay ₹30 through Razorpay, and get a short link (`yoursite.com/w/AbC123xy`) to send.
@@ -42,7 +42,7 @@ Supabase keeps your cards and photos (briefly: they are deleted after 7 days). T
 
 **Step 1: create the project**
 1. Go to https://supabase.com and sign up (GitHub or Google works).
-2. Click **New project**. Name it `wishcraft`, set a database password (save it somewhere, the site does not need it),
+2. Click **New project**. Name it `bearwish`, set a database password (save it somewhere, the site does not need it),
    choose the region **Mumbai** (closest to India) and the **Free** plan. Click **Create**. Wait about 2 minutes.
 
 **Step 2: create the table and the photo bucket**

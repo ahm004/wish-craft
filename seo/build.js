@@ -11,7 +11,7 @@ import { PAGES, LEGAL, PRICE, LIST_PRICE } from './content.js';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PUB = path.join(ROOT, 'public');
 const biz = JSON.parse(fs.readFileSync(path.join(ROOT, 'legal', 'business.json'), 'utf8'));
-const BRAND = biz.brand || 'WishCraft';
+const BRAND = biz.brand || 'Bearwish';
 const raw = String(process.env.SITE_URL || biz.website || '').trim().replace(/\/+$/, ''); // SITE_URL is handy for testing
 const SITE = /^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(:\d+)?$/i.test(raw) ? raw : '';
 const VERIFY = String(biz.googleVerification || '').trim();
@@ -147,7 +147,7 @@ function homeBlock(indexHtml) {
     lines.push(ld({
       '@context': 'https://schema.org',
       '@graph': [
-        { '@type': 'Organization', '@id': `${SITE}/#org`, name: BRAND, url: `${SITE}/`, logo: `${SITE}/icon-512.png` },
+        { '@type': 'Organization', '@id': `${SITE}/#org`, name: BRAND, url: `${SITE}/`, logo: `${SITE}/icon-512.png`, ...((biz.social || []).length ? { sameAs: biz.social } : {}) },
         { '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: BRAND, inLanguage: 'en-IN', publisher: { '@id': `${SITE}/#org` } },
         { '@type': 'WebApplication', name: BRAND, url: `${SITE}/`, description, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any (web browser)', image: `${SITE}/og.jpg`, inLanguage: 'en-IN', offers: { '@type': 'Offer', price: PRICE, priceCurrency: 'INR', availability: 'https://schema.org/InStock' } },
         faqs.length ? { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null,

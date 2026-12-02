@@ -940,7 +940,7 @@
         amount: c.amount,
         currency: c.currency,
         order_id: c.orderId,
-        name: 'WishCraft',
+        name: 'Bearwish',
         description: `Animated card for ${to}`,
         theme: { color: '#ff5c8a' },
         handler: async (resp) => {

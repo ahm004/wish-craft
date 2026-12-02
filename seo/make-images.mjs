@@ -32,7 +32,7 @@ p{position:absolute;left:70px;top:430px;margin:0;width:600px;font:500 31px/1.35 
 .glow{position:absolute;right:20px;top:50px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,111,168,.55),transparent 68%)}
 </style>
 <body data-theme="proposal"><div class="glow"></div><div class="ring"></div>
-<div class="brand"><i>✦</i> WishCraft</div>
+<div class="brand"><i>✦</i> Bearwish</div>
 <h1>Say it with a <em>little magic.</em></h1>
 <p>Animated birthday, proposal &amp; Valentine cards with teddies, photos and music.</p>
 <div class="pill">Preview free · ₹30 <s style="opacity:.6;font-weight:500">₹35</s></div>

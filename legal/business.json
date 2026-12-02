@@ -1,7 +1,6 @@
 {
   "_help": "Fill in every value that is still in [square brackets], then run: npm run legal",
-
-  "brand": "WishCraft",
+  "brand": "Bearwish",
   "legalName": "[Your full legal name, or registered business name]",
   "email": "[support@yourdomain.com]",
   "phone": "[+91 XXXXX XXXXX]",
@@ -9,9 +8,8 @@
   "city": "[City for legal jurisdiction, e.g. Mumbai]",
   "grievanceName": "[Name of the person handling complaints, can be you]",
   "grievanceEmail": "[grievance@yourdomain.com, can be the same as support]",
-  "website": "https://wish-craft-8wcu.vercel.app",
+  "website": "https://wish-craft-three.vercel.app",
   "googleVerification": "",
-
   "hours": "Monday to Saturday, 10:00 AM to 6:00 PM IST",
   "price": "30",
   "listPrice": "35",
@@ -19,5 +17,6 @@
   "refundDays": "7",
   "responseDays": "2",
   "cardLifetime": "7 days",
-  "updated": "26 November 2026"
+  "updated": "2 December 2026",
+  "social": []
 }

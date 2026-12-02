@@ -1,4 +1,4 @@
-/* WishCraft teddy: an original, interactive SVG bear (no images, no GIFs).
+/* Bearwish teddy: an original, interactive SVG bear (no images, no GIFs).
  *
  *   const t = Teddy.make({ gender: 'm', mood: 'happy', prop: 'rose' });
  *   parent.appendChild(t.el);            // t.el is a <div class="mascot">

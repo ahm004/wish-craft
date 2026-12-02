@@ -9,10 +9,10 @@ export const LIST_PRICE = '35'; // the usual price (shown as the discount)
 export const PAGES = [
   {
     key: 'birthday', slug: 'birthday-card', label: 'Birthday card', short: 'Birthday',
-    title: 'Animated Birthday Card Online, Send on WhatsApp | WishCraft',
+    title: 'Animated Birthday Card Online, Send on WhatsApp | Bearwish',
     description: 'Make an animated birthday card with a party-hat teddy, a gift box that opens, a cake to blow out, your photos and music. Preview free, ₹30 to send.',
     h1: 'Animated birthday cards that feel like a little party',
-    lead: 'A plain “happy birthday” text is gone in seconds. A WishCraft birthday card is something your friend opens, plays with and remembers: a gift box that wiggles until they tap it, your message written out like a letter, your photos as polaroids, and a cake whose candles they blow out before the whole screen bursts into confetti.',
+    lead: 'A plain “happy birthday” text is gone in seconds. A Bearwish birthday card is something your friend opens, plays with and remembers: a gift box that wiggles until they tap it, your message written out like a letter, your photos as polaroids, and a cake whose candles they blow out before the whole screen bursts into confetti.',
     includes: [
       'A gift box that opens with a burst of confetti',
       'Your message typed out on a handwritten letter, with soft typing sounds',
@@ -35,10 +35,10 @@ export const PAGES = [
   },
   {
     key: 'proposal', slug: 'proposal-card', label: 'Proposal card', short: 'Proposal',
-    title: 'Online Marriage Proposal Card with Teddies | WishCraft',
+    title: 'Online Marriage Proposal Card with Teddies | Bearwish',
     description: 'Propose with an animated card: a teddy runs in with a rose and asks the big question. The No button runs away. Add photos and music. Preview free, ₹30.',
     h1: 'Propose with a teddy who runs in holding a rose',
-    lead: 'Some questions deserve more than a text message. In a WishCraft proposal card, a nervous teddy runs in from the side holding a rose, your letter is written out line by line, your photos appear one by one, and then comes the big question. The “No” button keeps running away, and if they somehow find it, the teddy sits down and cries. When they say yes, the rose changes hands and both teddies run around happily before a hug.',
+    lead: 'Some questions deserve more than a text message. In a Bearwish proposal card, a nervous teddy runs in from the side holding a rose, your letter is written out line by line, your photos appear one by one, and then comes the big question. The “No” button keeps running away, and if they somehow find it, the teddy sits down and cries. When they say yes, the rose changes hands and both teddies run around happily before a hug.',
     includes: [
       'A boy or girl teddy that runs in with a rose, you choose who is who',
       'A sealed envelope that opens to a handwritten-style letter',
@@ -61,7 +61,7 @@ export const PAGES = [
   },
   {
     key: 'valentine', slug: 'valentine-card', label: 'Valentine card', short: 'Valentine',
-    title: 'Animated Valentine’s Day Card Online | WishCraft',
+    title: 'Animated Valentine’s Day Card Online | Bearwish',
     description: 'Ask “Will you be my Valentine?” with an animated card: a teddy with a rose, a sealed love letter and a No button that runs away. Preview free, ₹30.',
     h1: 'A Valentine’s card that blushes, runs and asks nicely',
     lead: 'Skip the forwarded image. This Valentine card arrives as a sealed envelope. Inside is a love letter written just for them, a shy teddy holding a rose, and one small question that the No button refuses to answer. Add your photos together, pick a romantic music-box tune, and send it on WhatsApp.',
@@ -87,7 +87,7 @@ export const PAGES = [
   },
   {
     key: 'anniversary', slug: 'anniversary-card', label: 'Anniversary card', short: 'Anniversary',
-    title: 'Animated Anniversary Card for Your Partner | WishCraft',
+    title: 'Animated Anniversary Card for Your Partner | Bearwish',
     description: 'Celebrate your anniversary with an animated card: two teddies dancing, a love letter, your photos through the years and music. Preview free, ₹30.',
     h1: 'An anniversary card with two teddies and all your memories',
     lead: 'A year together is worth more than a quick emoji. This anniversary card opens like a letter, writes your message out slowly, shows your favourite photos through the years as polaroids, and ends with two teddies dancing among the hearts. It is a small, warm way to say you would choose them all over again.',
@@ -113,7 +113,7 @@ export const PAGES = [
   },
   {
     key: 'congrats', slug: 'congratulations-card', label: 'Congratulations card', short: 'Congrats',
-    title: 'Animated Congratulations Card Online | WishCraft',
+    title: 'Animated Congratulations Card Online | Bearwish',
     description: 'Cheer someone on with an animated congratulations card: a gift to open, your message, fireworks and a teddy with a golden trophy. Preview free, ₹30.',
     h1: 'Congratulations cards with fireworks and a golden trophy',
     lead: 'New job, graduation, a promotion, a big result? Tell them you are proud of them in a way they will actually remember. This card opens like a gift, writes your message out like a letter, and finishes with fireworks, confetti and a teddy running victory laps with a golden trophy.',
@@ -139,7 +139,7 @@ export const PAGES = [
   },
   {
     key: 'thanks', slug: 'thank-you-card', label: 'Thank-you card', short: 'Thank you',
-    title: 'Animated Thank-You Card for Friends & Family | WishCraft',
+    title: 'Animated Thank-You Card for Friends & Family | Bearwish',
     description: 'Say thank you properly with an animated card: a teddy offering flowers, a heartfelt letter, your photos and soft music. Preview free, ₹30.',
     h1: 'A thank-you card that says it properly',
     lead: 'Some people make life easier just by being around. When “thanks” in a chat does not feel like enough, send this: a thank-you card with a bouquet-bearing teddy that bows, a letter written out with all you want to say, and the photos that remind you both why it matters.',
@@ -165,7 +165,7 @@ export const PAGES = [
   },
   {
     key: 'sorry', slug: 'sorry-card', label: 'Sorry card', short: 'Sorry',
-    title: 'Say Sorry with an Animated Apology Card | WishCraft',
+    title: 'Say Sorry with an Animated Apology Card | Bearwish',
     description: 'Make an apology they will actually open: a sad teddy with flowers, your heartfelt letter and a “Forgive me?” button. Preview free, ₹30 to send.',
     h1: 'A sorry card for when words in a chat are not enough',
     lead: 'Saying sorry is hard, and a one-line text can feel cold. This apology card walks in slowly with a sad teddy holding flowers, then shows your letter, written out one line at a time, with the question “Forgive me?” at the end. If they take their time, the teddy sits and waits. When they say yes, there is a hug.',
