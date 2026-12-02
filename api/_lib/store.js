@@ -25,13 +25,20 @@ function sbHeaders(extra = {}) {
   return h;
 }
 async function sb(pathname, { method = 'GET', body, headers = {} } = {}) {
-  const r = await fetch(`${SB_URL}${pathname}`, {
-    method,
-    headers: sbHeaders({ 'Content-Type': 'application/json', ...headers }),
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
+  let r;
+  try {
+    r = await fetch(`${SB_URL}${pathname}`, {
+      method,
+      headers: sbHeaders({ 'Content-Type': 'application/json', ...headers }),
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch (e) {
+    const err = new Error(`Supabase ${method} ${pathname} -> could not connect (${e.cause?.code || e.message})`);
+    err.tag = 'storage';
+    throw err;
+  }
   const text = await r.text();
-  if (!r.ok) throw new Error(`Supabase ${method} ${pathname} -> ${r.status}: ${text}`);
+  if (!r.ok) { const err = new Error(`Supabase ${method} ${pathname} -> ${r.status}: ${text}`); err.tag = 'storage'; throw err; }
   return text ? JSON.parse(text) : null;
 }
 

@@ -12,16 +12,23 @@ export const RAZORPAY_KEY_ID = KEY_ID;
 
 async function rzp(pathname, { method = 'GET', body } = {}) {
   if (!KEY_ID || !KEY_SECRET) throw httpError(500, 'Payments are not configured yet (missing Razorpay keys).');
-  const r = await fetch(`https://api.razorpay.com/v1${pathname}`, {
-    method,
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: 'Basic ' + Buffer.from(`${KEY_ID}:${KEY_SECRET}`).toString('base64'),
-    },
-    body: body ? JSON.stringify(body) : undefined,
-  });
+  let r;
+  try {
+    r = await fetch(`https://api.razorpay.com/v1${pathname}`, {
+      method,
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: 'Basic ' + Buffer.from(`${KEY_ID}:${KEY_SECRET}`).toString('base64'),
+      },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+  } catch (e) {
+    const err = new Error(`Razorpay ${method} ${pathname} -> could not connect (${e.cause?.code || e.message})`);
+    err.tag = 'payments';
+    throw err;
+  }
   const json = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(`Razorpay ${method} ${pathname} -> ${r.status}: ${json.error?.description || ''}`);
+  if (!r.ok) { const err = new Error(`Razorpay ${method} ${pathname} -> ${r.status}: ${json.error?.description || ''}`); err.tag = 'payments'; throw err; }
   return json;
 }
 

@@ -524,7 +524,7 @@
       throw new Error('Could not reach the server. Check your internet connection and try again.');
     }
     const j = await r.json().catch(() => ({}));
-    if (!r.ok) { const e = new Error(j.error || `Something went wrong (${r.status}).`); e.status = r.status; throw e; }
+    if (!r.ok) { const e = new Error((j.error || `Something went wrong (${r.status}).`) + (j.where ? ` (${j.where})` : '')); e.status = r.status; throw e; }
     return j;
   }
   async function uploadFile(target, blob, type) {

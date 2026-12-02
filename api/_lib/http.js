@@ -43,7 +43,9 @@ export function route(methods, fn) {
       await fn(req, res);
     } catch (e) {
       if (!e.expose) console.error(e);
-      send(res, e.status || 500, { error: e.expose ? e.message : 'Something went wrong. Please try again.' });
+      const out = { error: e.expose ? e.message : 'Something went wrong. Please try again.' };
+      if (!e.expose && e.tag) out.where = e.tag; // "storage" (Supabase) or "payments" (Razorpay)
+      send(res, e.status || 500, out);
     }
   };
 }

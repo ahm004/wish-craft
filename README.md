@@ -179,6 +179,19 @@ The pages ask `/api/price` for these numbers, so the buttons always show what is
 SEO descriptions comes from `PRICE`/`LIST_PRICE` in `seo/content.js` and `price`/`listPrice`/`discount` in
 `legal/business.json`: update those, then run `npm run seo` and `npm run legal`.
 
+## If "Something went wrong" appears on the live site
+
+The message is deliberately vague for customers, but it now ends with a word in brackets:
+- `(storage)` means the site could not talk to **Supabase** (wrong URL or key, table missing, project paused).
+- `(payments)` means the site could not talk to **Razorpay** (wrong or mismatched keys, account not activated).
+
+To see exactly what is wrong, open this private page in your browser (use your own `CRON_SECRET` value):
+
+`https://YOUR-SITE.vercel.app/api/health?secret=YOUR_CRON_SECRET`
+
+It tests your Supabase and Razorpay settings from inside Vercel and says in plain words what to fix. It never prints a
+secret, so you can copy its output when asking for help. Do not share the address with the secret in it.
+
 ## Good to know
 
 - **Fees:** Razorpay takes roughly 2% + GST per payment (about ₹0.7 on ₹30).
